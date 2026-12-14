@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Try out SKD CPNS 2026: 110 soal TWK, TIU, TKP sesuai kisi-kisi KepmenPANRB 674/2026, lengkap dengan nilai ambang batas, pembahasan, dan papan peringkat.">
+<title>Try Out SKD CPNS 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#eaf5ef);--mut:light-dark(#4d5a53,#9fb7aa);--em:#00a86b;--emd:light-dark(#007a4e,#2fd08f);--pk:light-dark(#ffd6e0,#4a1f2b);--card:light-dark(#f4f7f5,#0b2219);--line:light-dark(#d9e2dd,#1d3a2e);--bad:light-dark(#c8102e,#ff6b81);--warn:#f2b705}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{min-height:44px;padding:10px 20px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.em{background:var(--em);border-color:var(--em);color:#fff}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--em);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.top b{font-size:19px;font-weight:800}
+.top nav{margin-left:auto;display:flex;gap:6px}
+.top nav button{background:transparent;border:0;color:#fff;min-height:44px;padding:0 14px;border-radius:6px;font-weight:700}
+.top nav button[aria-current=true]{background:rgba(0,0,0,.18)}
+.disc{font-size:13px;color:var(--mut);padding:8px 0}
+</style>
+<header class="top"><div class="wrap"><b>Try Out SKD CPNS 2026</b><nav><button id="navHome" aria-current="true">Beranda</button><button id="navRank">Peringkat</button></nav></div></header>
+
+<!-- ============ BERANDA ============ -->
+<style>
+#home .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border-bottom:2px solid var(--ink)}
+#home .l{padding:44px 32px 40px 0}
+#home h1{font-size:clamp(34px,5vw,52px)}
+#home .l p{color:var(--mut);max-width:60ch}
+#home .r{background:var(--pk);padding:36px 32px;display:flex;flex-direction:column;gap:16px}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:26px 0}
+.blocks div{border:2px solid var(--ink);border-radius:10px;padding:14px}
+.blocks strong{display:block;font-size:34px;font-weight:800;line-height:1}
+.blocks span{font-size:14px;color:var(--mut)}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+#home input[type=text],#home select{width:100%;min-height:48px;border:2px solid var(--ink);border-radius:8px;padding:8px 12px;background:var(--bg)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px}
+.chk input{width:22px;height:22px;accent-color:var(--em)}
+.nab{width:100%;border-collapse:collapse;font-size:14px}
+.nab td,.nab th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.resume{border:2px dashed var(--ink);border-radius:8px;padding:12px;font-size:15px}
+.kisi{padding:36px 0 50px}
+.kisi h2{font-size:30px;margin-bottom:18px}
+.kgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.kgrid section{border-top:6px solid var(--em);padding-top:12px}
+.kgrid section:nth-child(2){border-color:var(--ink)}.kgrid section:nth-child(3){border-color:#e86a8a}
+.kgrid h3{font-size:20px;margin-bottom:6px}
+.kgrid ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}
+@media(max-width:820px){#home .hero{grid-template-columns:minmax(0,1fr)}#home .l{padding:30px 0}#home .r{margin:0 -20px;padding:26px 20px}.kgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="home"><div class="wrap">
+ <div class="hero">
+  <div class="l">
+   <h1>Simulasi CAT SKD 110 soal, dinilai dengan ambang batas 2026</h1>
+   <p>Soal disusun mengikuti kisi-kisi KepmenPANRB Nomor 674 Tahun 2026. Kerjakan dalam 100 menit, lihat apakah nilai Anda memenuhi nilai ambang batas, baca pembahasan, lalu bandingkan posisi Anda di papan peringkat.</p>
+   <div class="blocks">
+    <div><strong>30</strong><span>TWK · maks 150</span></div>
+    <div><strong>35</strong><span>TIU · maks 175</span></div>
+    <div><strong>45</strong><span>TKP · maks 225</span></div>
+   </div>
+   <table class="nab"><thead><tr><th>Jenis kebutuhan</th><th>Nilai ambang batas</th></tr></thead><tbody>
+    <tr><td>Umum</td><td>TWK 65 · TIU 80 · TKP 166</td></tr>
+    <tr><td>Cum laude / Diaspora</td><td>Total ≥ 311 dan TIU ≥ 85</td></tr>
+    <tr><td>Disabilitas / Putra-putri Papua</td><td>Total ≥ 286 dan TIU ≥ 60</td></tr>
+   </tbody></table>
+  </div>
+  <form class="r" id="startForm">
+   <h2 style="font-size:26px">Mulai try out</h2>
+   <div><label for="nm">Nama tampilan di peringkat</label><input type="text" id="nm" maxlength="40" required placeholder="mis. Rani – Bandung" autocomplete="nickname"></div>
+   <div><label for="jk">Jenis kebutuhan</label><select id="jk">
+     <option value="umum">Umum</option>
+     <option value="cumlaude">Cum laude / Diaspora</option>
+     <option value="disabilitas">Penyandang disabilitas / Putra-putri Papua</option>
+   </select></div>
+   <label class="chk" id="netraWrap" hidden><input type="checkbox" id="netra"> Disabilitas sensorik netra (durasi 130 menit)</label>
+   <label class="chk"><input type="checkbox" id="acak" checked> Acak urutan pilihan jawaban</label>
+   <div id="resume" class="resume" hidden></div>
+   <button class="btn em" type="submit">Mulai ujian · <span id="durTxt">100</span> menit</button>
+   <span style="font-size:13px;color:var(--mut)">Waktu berjalan terus sejak tombol ditekan. Ujian otomatis selesai saat waktu habis.</span>
+  </form>
+ </div>
+ <div class="kisi">
+  <h2>Cakupan materi sesuai kisi-kisi</h2>
+  <div class="kgrid">
+   <section><h3>Tes Wawasan Kebangsaan</h3><ul><li>Nasionalisme</li><li>Integritas</li><li>Bela negara</li><li>Empat konsensus kebangsaan</li><li>Bahasa Indonesia</li></ul><p class="disc">Benar 5, salah/kosong 0.</p></section>
+   <section><h3>Tes Intelegensia Umum</h3><ul><li>Verbal: silogisme, penalaran induktif, analitis</li><li>Numerik: berhitung, deret angka, perbandingan kuantitatif, soal cerita</li><li>Figural: serial, analogi, penalaran matriks</li></ul><p class="disc">Benar 5, salah/kosong 0.</p></section>
+   <section><h3>Tes Karakteristik Pribadi</h3><ul><li>Pelayanan publik · Jejaring kerja</li><li>Sosial budaya · Adaptasi TIK</li><li>Profesionalisme · Anti radikalisme</li></ul><p class="disc">Setiap pilihan bernilai 1–5, kosong 0.</p></section>
+  </div>
+  <p class="disc">Try out ini adalah latihan mandiri dan bukan layanan resmi BKN maupun KemenPANRB. Soal merupakan soal latihan baru, bukan soal ujian sebenarnya.</p>
+ </div>
+</div></main>
+
+<!-- ============ UJIAN ============ -->
+<style>
+#exam{padding:18px 0 60px}
+.ebar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.timer{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;background:var(--ink);color:var(--bg);padding:4px 16px;border-radius:8px}
+.timer.low{background:var(--bad);color:#fff}
+.who{color:var(--mut);font-size:15px}
+.ebar .btn{margin-left:auto}
+.egrid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}
+.qcard{border:2px solid var(--ink);border-radius:12px;padding:22px}
+.qhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.qno{font-size:22px;font-weight:800}
+.tag{font-size:13px;font-weight:700;border-radius:20px;padding:3px 10px;background:var(--pk)}
+.tag.twk{background:var(--em);color:#fff}.tag.tiu{background:var(--ink);color:var(--bg)}
+.qtext{white-space:pre-line;font-size:17px;margin-bottom:16px;max-width:75ch}
+.figrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 18px}
+.fig{width:76px;height:76px;border:1.5px solid var(--line);border-radius:6px;background:light-dark(#fff,#0f2a1f);display:grid;place-items:center;font-size:30px;font-weight:800;color:var(--mut)}
+.fig svg{width:70px;height:70px;color:var(--ink)}
+.mgrid{display:grid;grid-template-columns:repeat(3,76px);gap:6px;margin:4px 0 18px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;min-height:52px;width:100%}
+.opt:hover{border-color:var(--ink)}
+.opt .L{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800}
+.opt[aria-pressed=true]{border-color:var(--em);background:light-dark(#e6f7f0,#0d3324)}
+.opt[aria-pressed=true] .L{background:var(--em);border-color:var(--em);color:#fff}
+.opt .fig{width:62px;height:62px}.opt .fig svg{width:56px;height:56px}
+.qnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.qnav .btn{flex:1 1 140px}
+.btn.ragu{background:var(--warn);border-color:var(--warn);color:#111}
+.panel{border:2px solid var(--ink);border-radius:12px;padding:16px;position:sticky;top:12px}
+.panel h3{font-size:16px;margin:10px 0 6px}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}
+.nums button{min-height:40px;border:1.5px solid var(--line);background:var(--bg);border-radius:6px;font-size:14px;font-weight:700;padding:0}
+.nums button.ok{background:var(--em);border-color:var(--em);color:#fff}
+.nums button.rg{background:var(--warn);border-color:var(--warn);color:#111}
+.nums button.cur{outline:3px solid var(--ink);outline-offset:1px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+@media(max-width:900px){.egrid{grid-template-columns:minmax(0,1fr)}.panel{position:static}.timer{font-size:24px}}
+</style>
+<main id="exam" hidden><div class="wrap">
+ <div class="ebar"><span class="timer" id="timer">100:00</span><span class="who" id="who"></span><button class="btn" id="finishBtn">Selesai ujian</button></div>
+ <div class="egrid">
+  <div class="qcard" id="qcard"></div>
+  <aside class="panel"><div id="prog" style="font-weight:700"></div><div id="navNums"></div>
+   <div class="legend"><span><i style="background:var(--em)"></i>Dijawab</span><span><i style="background:var(--warn)"></i>Ragu-ragu</span><span><i></i>Belum</span></div></aside>
+ </div>
+</div></main>
+
+<!-- ============ HASIL ============ -->
+<style>
+#result{padding:0 0 60px}
+.rhero{padding:34px 0 26px;border-bottom:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.rhero h1{font-size:clamp(30px,4.4vw,48px)}
+.verdict{font-size:15px;font-weight:800;padding:6px 14px;border-radius:30px;display:inline-block;margin-bottom:12px}
+.verdict.y{background:var(--em);color:#fff}.verdict.n{background:var(--bad);color:#fff}
+.total{font-size:84px;font-weight:800;line-height:.9;text-align:right}
+.total small{display:block;font-size:15px;color:var(--mut);font-weight:500;margin-top:8px}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+.sub{border:2px solid var(--ink);border-radius:12px;padding:16px}
+.sub .n{font-size:40px;font-weight:800;line-height:1}
+.sub .k{font-weight:700}
+.bar{height:12px;border-radius:6px;background:var(--line);position:relative;margin:12px 0 6px}
+.bar>i{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--em)}
+.bar>b{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink)}
+.sub small{color:var(--mut);font-size:13px}
+.sub.fail .bar>i{background:var(--bad)}
+.rk{background:var(--pk);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.rk strong{font-size:22px}
+.sect h2{font-size:26px;margin:34px 0 12px}
+.det{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+.drow{display:grid;grid-template-columns:minmax(0,1fr) 120px 64px;gap:10px;align-items:center;font-size:15px;padding:5px 0;border-bottom:1px solid var(--line)}
+.drow .bar{margin:0}
+.drow span:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.filt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filt button{min-height:40px;border:2px solid var(--ink);background:var(--bg);border-radius:20px;padding:0 14px;font-weight:700;font-size:14px}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pb{border-bottom:1px solid var(--line);padding:16px 0}
+.pb .qtext{font-size:16px;margin-bottom:8px}
+.pb ol{margin:6px 0;padding-left:22px;font-size:15px}
+.pb li.c{color:var(--emd);font-weight:700}.pb li.w{color:var(--bad);text-decoration:line-through}
+.pb .ex{background:var(--card);border-radius:8px;padding:10px 12px;font-size:15px;margin-top:8px}
+.mark{font-weight:800;font-size:14px}
+@media(max-width:760px){.subs,.det{grid-template-columns:minmax(0,1fr)}.rhero{grid-template-columns:minmax(0,1fr)}.total{text-align:left;font-size:64px}}
+</style>
+<main id="result" hidden><div class="wrap">
+ <div class="rhero"><div><span class="verdict" id="verd"></span><h1 id="rTitle"></h1><p class="who" id="rWho"></p></div><div class="total" id="rTotal"></div></div>
+ <div class="subs" id="subs"></div>
+ <div class="rk" id="rkBox"><span id="rkTxt">Menyimpan ke papan peringkat…</span><button class="btn ghost" id="seeRank">Lihat peringkat</button><button class="btn em" id="again">Ulangi try out</button></div>
+ <div class="sect"><h2>Rincian per materi</h2><div class="det" id="det"></div></div>
+ <div class="sect"><h2>Pembahasan</h2><div class="filt" id="pfilt"></div><div id="pbList"></div></div>
+</div></main>
+
+<!-- ============ PERINGKAT ============ -->
+<style>
+#rank{padding:30px 0 60px}
+#rank h1{font-size:clamp(30px,4.4vw,44px);margin-bottom:8px}
+#rank p{color:var(--mut);max-width:70ch}
+.rt{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+.rt th{text-align:left;font-size:13px;color:var(--mut);border-bottom:2px solid var(--ink);padding:8px 6px}
+.rt td{padding:10px 6px;border-bottom:1px solid var(--line)}
+.rt td.num,.rt th.num{text-align:right}
+.rt tr.me td{background:var(--pk)}
+.rt .pos{font-weight:800;font-size:18px;width:46px}
+.rt .tot{font-weight:800}
+.ok{color:var(--emd);font-weight:700}.no{color:var(--bad);font-weight:700}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 6px}
+.podium div{border:2px solid var(--ink);border-radius:12px;padding:14px;background:var(--card)}
+.podium div:first-child{background:var(--em);color:#fff;border-color:var(--em)}
+.podium b{display:block;font-size:30px;font-weight:800}
+.podium span{font-size:15px;overflow-wrap:anywhere}
+.empty{border:2px dashed var(--line);border-radius:12px;padding:26px;text-align:center;color:var(--mut);margin-top:16px}
+@media(max-width:640px){.rt .hm{display:none}.podium{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="rank" hidden><div class="wrap">
+ <h1>Papan peringkat</h1>
+ <p>Diurutkan seperti pengolahan hasil SKD: peserta yang memenuhi nilai ambang batas di atas, lalu nilai total tertinggi. Bila total sama, dibandingkan TKP, kemudian TIU, kemudian TWK. Setiap peserta tercatat dengan hasil terbaiknya.</p>
+ <div class="filt" id="rfilt"></div>
+ <div class="podium" id="podium"></div>
+ <div class="scroll"><table class="rt"><thead><tr><th>#</th><th>Nama</th><th class="hm">Kebutuhan</th><th class="num">TWK</th><th class="num">TIU</th><th class="num">TKP</th><th class="num">Total</th><th>Status</th></tr></thead><tbody id="rbody"></tbody></table></div>
+ <div class="empty" id="rEmpty">Memuat papan peringkat…</div>
+</div></main>
+
+<div class="wrap disc" style="border-top:1px solid var(--line);margin-top:0">Rujukan: KepmenPANRB No. 674 Tahun 2026, Lampiran I huruf F dan Lampiran II. Latihan tidak resmi.</div>
+
+<!-- dialog -->
+<style>
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:16px;z-index:20}
+.modal>div{background:var(--bg);border-radius:14px;padding:24px;max-width:440px;width:100%;border:2px solid var(--ink)}
+.modal h3{font-size:22px;margin-bottom:8px}
+.modal .row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}.modal .row .btn{flex:1}
+</style>
+<div class="modal" id="modal" hidden><div role="dialog" aria-modal="true" aria-labelledby="mT"><h3 id="mT"></h3><p id="mB"></p><div class="row"><button class="btn ghost" id="mNo">Kembali</button><button class="btn em" id="mYes">Ya, selesai</button></div></div></div>
+
+<script src="config.js"></script>
+<script src="soal.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S=window.SOAL;
+const JK={umum:'Umum',cumlaude:'Cum laude / Diaspora',disabilitas:'Disabilitas / Papua'};
+const NAB={twk:65,tiu:80,tkp:166};
+const LS='tryoutSKD2026';
+const store={get(k){try{return JSON.parse(localStorage.getItem(LS+k))}catch(e){return null}},set(k,v){try{localStorage.setItem(LS+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(LS+k)}catch(e){}}};
+
+/* ---------- daftar soal gabungan ---------- */
+const ALL=[...S.twk.map(x=>({...x,k:'twk'})),...S.tiu.map(x=>({...x,k:'tiu'})),...S.tkp.map(x=>({...x,k:'tkp'}))];
+
+/* ---------- gambar figural ---------- */
+const FILL={w:'var(--bg)',g:'#8a948f',b:'currentColor'};
+function poly(n,r,cx=40,cy=40,off){off=off??(n%2?0:180/n);let p=[];for(let i=0;i<n;i++){const a=(off+i*360/n-90)*Math.PI/180;p.push((cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1))}return p.join(' ')}
+function shape(t,cx,cy,r,f,rot=0){
+ const st=`fill:${f};stroke:currentColor;stroke-width:2.5`;
+ const tr=rot?` transform="rotate(${rot} ${cx} ${cy})"`:'';
+ if(t==='circle')return `<circle cx="${cx}" cy="${cy}" r="${r}" style="${st}"/>`;
+ if(t==='square')return `<rect x="${cx-r*.88}" y="${cy-r*.88}" width="${r*1.76}" height="${r*1.76}" style="${st}"${tr}/>`;
+ if(t==='diamond')return `<polygon points="${poly(4,r,cx,cy,0)}" style="${st}"${tr}/>`;
+ if(t==='tri')return `<polygon points="${poly(3,r,cx,cy+r*.15,0)}" style="${st}"${tr}/>`;
+ return '';
+}
+function fig(spec){
+ if(spec==null)return '<div class="fig">?</div>';
+ const [t,a]=spec.split(':');let g='';
+ if(t==='arrow')g=`<g transform="rotate(${a} 40 40)"><line x1="40" y1="66" x2="40" y2="20" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><polygon points="40,10 28,28 52,28" fill="currentColor"/></g>`;
+ else if(t==='poly')g=`<polygon points="${poly(+a,28)}" style="fill:var(--bg);stroke:currentColor;stroke-width:2.5"/>`;
+ else if(t==='quad'){const q=[[14,14],[40,14],[40,40],[14,40]];g=(a!=='x'?`<rect x="${q[a][0]}" y="${q[a][1]}" width="26" height="26" fill="currentColor"/>`:'')+`<rect x="14" y="14" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="40" y1="14" x2="40" y2="66" stroke="currentColor" stroke-width="2"/><line x1="14" y1="40" x2="66" y2="40" stroke="currentColor" stroke-width="2"/>`}
+ else if(t==='sh'){const [s,z,f,r]=a.split(',');g=shape(s,40,40,z==='big'?26:13,FILL[f],+(r||0))}
+ else if(t==='multi'){const [s,n]=a.split(',');const pos={1:[[40,40]],2:[[24,40],[56,40]],3:[[40,22],[22,56],[58,56]],4:[[24,24],[56,24],[24,56],[56,56]]}[n];g=pos.map(p=>shape(s,p[0],p[1],11,'currentColor')).join('')}
+ return `<div class="fig"><svg viewBox="0 0 80 80" aria-hidden="true">${g}</svg></div>`;
+}
+function qBody(q){
+ let h=`<div class="qtext">${esc(q.q)}</div>`;
+ if(q.seq)h+=`<div class="figrow">${q.seq.map(fig).join('')}${fig(null)}</div>`;
+ if(q.ana)h+=`<div class="figrow">${fig(q.ana[0])}<span style="font-size:24px;font-weight:800">:</span>${fig(q.ana[1])}<span style="font-size:24px;font-weight:800">=</span>${fig(q.ana[2])}<span style="font-size:24px;font-weight:800">:</span>${fig(null)}</div>`;
+ if(q.grid)h+=`<div class="mgrid">${q.grid.map(fig).join('')}</div>`;
+ return h;
+}
+const isFig=q=>!!(q.seq||q.ana||q.grid);
+const optHTML=(q,i)=>isFig(q)?fig(q.o[i]):esc(q.o[i]);
+
+/* ---------- state ---------- */
+let st=store.get('cur'); // {name,jk,netra,order:[[perm]],ans:[],rg:[],cur,end,start}
+let tick=null;
+
+function shuffle(n,on){const a=[...Array(n).keys()];if(on)for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function show(id){for(const m of ['home','exam','result','rank'])$(m).hidden=m!==id;$('navHome').setAttribute('aria-current',id==='home');$('navRank').setAttribute('aria-current',id==='rank');window.scrollTo(0,0)}
+
+/* ---------- beranda ---------- */
+const saved=store.get('prof');if(saved){$('nm').value=saved.name||'';$('jk').value=saved.jk||'umum'}
+function syncJk(){const d=$('jk').value==='disabilitas';$('netraWrap').hidden=!d;if(!d)$('netra').checked=false;$('durTxt').textContent=$('netra').checked?130:100}
+$('jk').addEventListener('change',syncJk);$('netra').addEventListener('change',syncJk);syncJk();
+function homeResume(){
+ const r=$('resume');
+ if(st&&st.end>Date.now()){r.hidden=false;r.innerHTML=`Ada ujian yang belum selesai atas nama <b>${esc(st.name)}</b>. <button type="button" class="btn em" id="resBtn" style="margin-top:8px">Lanjutkan ujian</button>`;$('resBtn').onclick=()=>enterExam()}
+ else if(st){finish(true)}else r.hidden=true;
+}
+$('startForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=$('nm').value.trim();if(!name)return;
+ const jk=$('jk').value,netra=$('netra').checked,ac=$('acak').checked;
+ store.set('prof',{name,jk});
+ const now=Date.now();
+ st={name,jk,netra,order:ALL.map(q=>shuffle(5,ac)),ans:Array(ALL.length).fill(-1),rg:Array(ALL.length).fill(false),cur:0,start:now,end:now+(netra?130:100)*60000};
+ store.set('cur',st);enterExam();
+});
+
+/* ---------- ujian ---------- */
+function enterExam(){show('exam');$('who').textContent=`${st.name} · ${JK[st.jk]}`;renderQ();renderNav();clearInterval(tick);tick=setInterval(updTimer,1000);updTimer()}
+function updTimer(){
+ const left=Math.max(0,st.end-Date.now());const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;
+ $('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+ $('timer').classList.toggle('low',left<5*60000);
+ if(left<=0){clearInterval(tick);finish(true)}
+}
+function renderQ(){
+ const i=st.cur,q=ALL[i],perm=st.order[i];
+ const lbl={twk:'TWK',tiu:'TIU',tkp:'TKP'}[q.k];
+ $('qcard').innerHTML=`<div class="qhead"><span class="qno">Soal ${i+1}</span><span class="tag ${q.k}">${lbl}</span><span class="tag" style="background:var(--card)">${esc(q.s)}</span></div>${qBody(q)}
+ <div class="opts">${perm.map((oi,pos)=>`<button class="opt" data-pos="${pos}" aria-pressed="${st.ans[i]===oi}"><span class="L">${'ABCDE'[pos]}</span><span>${optHTML(q,oi)}</span></button>`).join('')}</div>
+ <div class="qnav"><button class="btn ghost" id="prev" ${i===0?'disabled':''}>‹ Sebelumnya</button><button class="btn ragu" id="rgBtn">${st.rg[i]?'Batal ragu-ragu':'Ragu-ragu'}</button><button class="btn" id="next">${i===ALL.length-1?'Selesai':'Berikutnya ›'}</button></div>`;
+ $('qcard').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const oi=perm[+b.dataset.pos];st.ans[i]=st.ans[i]===oi?-1:oi;save();renderQ();renderNav()});
+ $('prev').onclick=()=>go(i-1);
+ $('next').onclick=()=>i===ALL.length-1?askFinish():go(i+1);
+ $('rgBtn').onclick=()=>{st.rg[i]=!st.rg[i];save();renderQ();renderNav()};
+}
+function go(i){if(i<0||i>=ALL.length)return;st.cur=i;save();renderQ();renderNav();if(window.innerWidth<900)$('qcard').scrollIntoView({block:'start'})}
+function save(){store.set('cur',st)}
+function renderNav(){
+ const done=st.ans.filter(a=>a>=0).length;
+ $('prog').textContent=`Terjawab ${done} dari ${ALL.length}`;
+ const grp=[['TWK',0,30],['TIU',30,65],['TKP',65,110]];
+ $('navNums').innerHTML=grp.map(([n,a,b])=>`<h3>${n}</h3><div class="nums">${Array.from({length:b-a},(_,j)=>{const i=a+j;const c=[st.rg[i]?'rg':st.ans[i]>=0?'ok':'',i===st.cur?'cur':''].join(' ');return `<button class="${c}" data-i="${i}" aria-label="Soal ${i+1}">${i+1}</button>`}).join('')}</div>`).join('');
+ $('navNums').querySelectorAll('button').forEach(b=>b.onclick=()=>go(+b.dataset.i));
+}
+document.addEventListener('keydown',e=>{
+ if($('exam').hidden||!$('modal').hidden||e.target.tagName==='INPUT')return;
+ if(e.key==='ArrowRight')go(st.cur+1);else if(e.key==='ArrowLeft')go(st.cur-1);
+ else{const k='abcde'.indexOf(e.key.toLowerCase());if(k>=0){const b=$('qcard').querySelector(`.opt[data-pos="${k}"]`);b&&b.click()}}
+});
+function askFinish(){
+ const kosong=st.ans.filter(a=>a<0).length,rg=st.rg.filter(Boolean).length;
+ $('mT').textContent='Akhiri ujian sekarang?';
+ $('mB').textContent=`${kosong} soal belum dijawab dan ${rg} soal ditandai ragu-ragu. Setelah diakhiri, jawaban tidak dapat diubah.`;
+ $('modal').hidden=false;$('mNo').focus();
+}
+$('finishBtn').onclick=askFinish;$('mNo').onclick=()=>$('modal').hidden=true;$('mYes').onclick=()=>{$('modal').hidden=true;finish(false)};
+
+/* ---------- penilaian ---------- */
+function score(s){
+ const r={twk:0,tiu:0,tkp:0,det:{}};
+ ALL.forEach((q,i)=>{const a=s.ans[i];let v=0,mx=5;
+  if(q.k==='tkp')v=a<0?0:5-a;else v=a===q.a?5:0;
+  r[q.k]+=v;const d=r.det[q.k+'|'+q.s]??={k:q.k,s:q.s,v:0,m:0};d.v+=v;d.m+=mx});
+ r.total=r.twk+r.tiu+r.tkp;
+ if(s.jk==='umum'){r.pass={twk:r.twk>=NAB.twk,tiu:r.tiu>=NAB.tiu,tkp:r.tkp>=NAB.tkp};r.lulus=r.pass.twk&&r.pass.tiu&&r.pass.tkp}
+ else{const [t,ti]=s.jk==='cumlaude'?[311,85]:[286,60];r.req={total:t,tiu:ti};r.pass={tiu:r.tiu>=ti,total:r.total>=t};r.lulus=r.pass.tiu&&r.pass.total}
+ return r;
+}
+let last=null;
+function finish(auto){
+ clearInterval(tick);
+ const s=st;const r=score(s);const dur=Math.min(Date.now(),s.end)-s.start;
+ last={s,r,dur};store.set('last',last);store.del('cur');st=null;
+ renderResult(auto);pushScore();
+}
+function renderResult(auto){
+ const {s,r,dur}=last;show('result');
+ $('verd').className='verdict '+(r.lulus?'y':'n');$('verd').textContent=r.lulus?'Memenuhi nilai ambang batas':'Belum memenuhi nilai ambang batas';
+ const lemah=Object.values(r.det).sort((a,b)=>a.v/a.m-b.v/b.m)[0];
+ $('rTitle').textContent=r.lulus?`Nilai Anda ${r.total} dan lolos ambang batas ${JK[s.jk].toLowerCase()}`:`Nilai Anda ${r.total}; perkuat ${lemah.s.toLowerCase()} lebih dulu`;
+ $('rWho').textContent=`${s.name} · ${JK[s.jk]} · waktu ${Math.floor(dur/60000)} menit ${Math.floor(dur/1000)%60} detik${auto?' · waktu habis':''}`;
+ $('rTotal').innerHTML=`${r.total}<small>dari 550</small>`;
+ const mx={twk:150,tiu:175,tkp:225},nm={twk:'TWK',tiu:'TIU',tkp:'TKP'};
+ $('subs').innerHTML=['twk','tiu','tkp'].map(k=>{
+  let th=s.jk==='umum'?NAB[k]:(k==='tiu'?r.req.tiu:null);
+  const ok=th==null?true:r[k]>=th;
+  return `<div class="sub ${ok?'':'fail'}"><div class="k">${nm[k]}</div><div class="n">${r[k]}<span style="font-size:18px;color:var(--mut)"> / ${mx[k]}</span></div><div class="bar"><i style="width:${r[k]/mx[k]*100}%"></i>${th!=null?`<b style="left:${th/mx[k]*100}%"></b>`:''}</div><small>${th!=null?`Ambang batas ${th} · ${ok?'terpenuhi':'kurang '+(th-r[k])}`:'Tidak ada ambang batas per subtes'}</small></div>`}).join('')
+  +(s.jk!=='umum'?`<div class="sub ${r.pass.total?'':'fail'}" style="grid-column:1/-1"><div class="k">Nilai kumulatif</div><div class="bar"><i style="width:${r.total/550*100}%"></i><b style="left:${r.req.total/550*100}%"></b></div><small>Minimal ${r.req.total} · ${r.pass.total?'terpenuhi':'kurang '+(r.req.total-r.total)}</small></div>`:'');
+ $('det').innerHTML=Object.values(r.det).map(d=>`<div class="drow"><span>${nm[d.k]} · ${esc(d.s)}</span><div class="bar"><i style="width:${d.v/d.m*100}%"></i></div><span>${d.v}/${d.m}</span></div>`).join('');
+ renderPB('salah');
+ $('pfilt').innerHTML=[['salah','Salah & kosong'],['twk','TWK'],['tiu','TIU'],['tkp','TKP'],['semua','Semua']].map(([v,l])=>`<button data-v="${v}" aria-pressed="${v==='salah'}">${l}</button>`).join('');
+ $('pfilt').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('pfilt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPB(b.dataset.v)});
+}
+function renderPB(f){
+ const {s}=last;
+ const rows=ALL.map((q,i)=>({q,i,a:s.ans[i]})).filter(({q,i,a})=>f==='semua'||f===q.k||(f==='salah'&&(q.k==='tkp'?a!==0:a!==q.a)));
+ $('pbList').innerHTML=rows.length?rows.map(({q,i,a})=>{
+  const perm=s.order[i];let mark,list;
+  if(q.k==='tkp'){const v=a<0?0:5-a;mark=`<span class="mark">Nilai ${v} dari 5</span>`;
+   list=perm.map((oi,p)=>`<li class="${oi===0?'c':''}">${optHTML(q,oi)} <small>(${5-oi} poin${oi===a?', pilihan Anda':''})</small></li>`).join('')}
+  else{const ok=a===q.a;mark=`<span class="mark ${ok?'ok':'no'}">${ok?'Benar +5':a<0?'Tidak dijawab':'Salah'}</span>`;
+   list=perm.map(oi=>`<li class="${oi===q.a?'c':oi===a?'w':''}">${optHTML(q,oi)}${oi===a?' <small>(pilihan Anda)</small>':''}</li>`).join('')}
+  return `<div class="pb"><div class="qhead"><span class="qno" style="font-size:17px">Soal ${i+1}</span><span class="tag ${q.k}">${q.k.toUpperCase()}</span>${mark}</div>${qBody(q)}<ol type="A" ${isFig(q)?'style="display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0"':''}>${list}</ol>${q.p?`<div class="ex">${esc(q.p)}</div>`:''}</div>`}).join(''):'<p class="who">Tidak ada soal pada kategori ini.</p>';
+}
+$('again').onclick=()=>{show('home');homeResume()};
+$('seeRank').onclick=()=>openRank();
+
+/* ---------- peringkat (Supabase atau lokal) ---------- */
+const CFG=window.TRYOUT_CONFIG||{};
+const online=!!(CFG.SUPABASE_URL&&CFG.SUPABASE_KEY);
+let myId=store.get('dev');
+if(!myId){myId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():Date.now()+'-'+String(Math.random()).slice(2);store.set('dev',myId)}
+let rows=[],rf='semua',dbState=online?'wait':'local',poll=null;
+const better=(a,b)=>(+b.lulus-+a.lulus)||(b.total-a.total)||(b.tkp-a.tkp)||(b.tiu-a.tiu)||(b.twk-a.twk)||(a.dur-b.dur);
+const API=online?CFG.SUPABASE_URL.replace(/\/+$/,'')+'/rest/v1/'+(CFG.TABLE||'skd_scores'):'';
+const H={apikey:CFG.SUPABASE_KEY,'Content-Type':'application/json'};
+function bestPer(list){
+ const m=new Map();
+ for(const x of list){const k=x.device_id+'|'+x.jk;const o=m.get(k);
+  if(!o)m.set(k,{...x,id:x.device_id,n:1});
+  else m.set(k,better(o,x)<=0?{...o,n:o.n+1}:{...x,id:x.device_id,n:o.n+1})}
+ return [...m.values()];
+}
+async function loadRank(){
+ if(!online){rows=bestPer(store.get('hist')||[]);dbState='local';if(!$('rank').hidden)renderRank();return}
+ try{
+  const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),10000);
+  const res=await fetch(API+'?select=device_id,nama,jk,twk,tiu,tkp,total,lulus,dur&order=total.desc&limit=5000',{headers:H,signal:ctl.signal});
+  clearTimeout(t);if(!res.ok)throw new Error(res.status);
+  rows=bestPer(await res.json());dbState='ok';
+ }catch(e){dbState='err'}
+ if(!$('rank').hidden)renderRank();
+}
+async function pushScore(){
+ const {s,r,dur}=last;
+ const rec={device_id:myId,nama:s.name.slice(0,40),jk:s.jk,twk:r.twk,tiu:r.tiu,tkp:r.tkp,total:r.total,lulus:r.lulus,dur:Math.round(dur)};
+ $('rkTxt').textContent='Menyimpan ke papan peringkat…';
+ try{
+  if(online){
+   const res=await fetch(API,{method:'POST',headers:{...H,Prefer:'return=minimal'},body:JSON.stringify(rec)});
+   if(!res.ok)throw new Error(res.status);
+  }else{const h=store.get('hist')||[];h.push(rec);store.set('hist',h.slice(-200))}
+  await loadRank();
+  const list=rows.filter(x=>x.jk===rec.jk).sort(better);
+  const me=list.find(x=>x.id===myId);const pos=list.indexOf(me)+1;
+  const kept=me&&me.total>rec.total;
+  $('rkTxt').innerHTML=(online?'':'Mode lokal (hanya perangkat ini). ')+(kept?`Tersimpan. Hasil terbaik Anda (${+me.total}) tetap dipakai · peringkat <strong>#${pos}</strong> di kebutuhan ${esc(JK[rec.jk])}`:`Tersimpan · peringkat <strong>#${pos}</strong> dari ${list.length} peserta kebutuhan ${esc(JK[rec.jk])}`);
+ }catch(e){$('rkTxt').textContent='Hasil belum bisa disimpan ke papan peringkat. Periksa koneksi internet lalu coba lagi nanti.'}
+}
+function openRank(){show('rank');renderRank();loadRank();clearInterval(poll);poll=setInterval(()=>{if($('rank').hidden)clearInterval(poll);else loadRank()},30000)}
+function renderRank(){
+ $('rfilt').innerHTML=[['semua','Semua'],['umum','Umum'],['cumlaude','Cum laude / Diaspora'],['disabilitas','Disabilitas / Papua']].map(([v,l])=>`<button data-v="${v}" aria-pressed="${v===rf}">${l}</button>`).join('');
+ $('rfilt').querySelectorAll('button').forEach(b=>b.onclick=()=>{rf=b.dataset.v;renderRank()});
+ const list=rows.filter(x=>rf==='semua'||x.jk===rf).sort(better);
+ $('podium').innerHTML=list.slice(0,3).map((x,i)=>`<div><b>${i+1}. ${+x.total}</b><span>${esc(x.nama)}</span></div>`).join('');
+ $('rbody').innerHTML=list.map((x,i)=>`<tr class="${x.id===myId?'me':''}"><td class="pos">${i+1}</td><td>${esc(x.nama)}${x.n>1?` <small style="color:var(--mut)">(${+x.n}×)</small>`:''}</td><td class="hm">${esc(JK[x.jk]||'')}</td><td class="num">${+x.twk}</td><td class="num">${+x.tiu}</td><td class="num">${+x.tkp}</td><td class="num tot">${+x.total}</td><td class="${x.lulus?'ok':'no'}">${x.lulus?'Memenuhi NAB':'Belum'}</td></tr>`).join('');
+ const e=$('rEmpty');
+ if(dbState==='wait'&&!rows.length){e.hidden=false;e.textContent='Memuat papan peringkat…'}
+ else if(dbState==='err'){e.hidden=false;e.textContent='Papan peringkat gagal dimuat. Periksa koneksi internet; daftar diperbarui otomatis setiap 30 detik.'}
+ else if(dbState==='local'){e.hidden=false;e.textContent=list.length?'Mode lokal: daftar ini hanya berisi hasil dari perangkat ini. Hubungkan Supabase (lihat README) agar peringkat dipakai bersama.':'Mode lokal: belum ada hasil di perangkat ini.'}
+ else if(!list.length){e.hidden=false;e.textContent='Belum ada peserta pada kategori ini. Jadilah yang pertama!'}
+ else e.hidden=true;
+}
+$('navRank').onclick=openRank;$('navHome').onclick=()=>{if(st&&!$('exam').hidden){return}show('home');homeResume()};
+loadRank();
+
+/* ---------- mulai ---------- */
+last=store.get('last');
+if(st&&st.end>Date.now())enterExam();else{homeResume()}
+}
+</script>
+</body>
+</html>
